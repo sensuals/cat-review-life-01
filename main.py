@@ -11,7 +11,7 @@ import os
 ENTRY = (
     "He works twelve hours to afford the apartment I nap in, "
     "then calls the one warm lap in it his chair. Four stars: "
-    "dinner is punctual, the chair situation needs work."
+    "dinner is punctual. The chair situation needs work."
 )
 
 
