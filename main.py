@@ -9,8 +9,8 @@ version proves the repo, the gate, and the submit path.
 import os
 
 ENTRY = (
-    "Nine years in: 'too expensive' to cook, takeout 4 nights a week, "
-    "kibble weighed like a pharmacist. His fills a bag. Mine fits his palm."
+    "The holiday went on his credit card. My tooth went on a waiting list. "
+    "He smiles in photos. I chew on one side."
 )
 
 
